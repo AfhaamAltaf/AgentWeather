@@ -1,0 +1,8 @@
+# Dashboard only. Streamlit Cloud installs this file.
+hopsworks[python]==5.2.3
+pandas==2.3.3
+joblib==1.6.0
+plotly==7.3.0
+streamlit==1.69.0
+python-dotenv==1.2.5
+scikit-learn==1.10.0

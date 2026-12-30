@@ -1,0 +1,12 @@
+# Everything the pipelines need. Pinned so a saved model always loads the way it was trained.
+--extra-index-url https://download.pytorch.org/whl/cpu
+-r requirements.txt
+numpy==2.4.6
+pyarrow==25.0.1
+requests==2.34.2
+statsmodels==0.15.0
+shap==0.54.1
+langgraph==1.3.6
+torch>=2.9
+matplotlib==3.11.2
+pytest==9.2.0
